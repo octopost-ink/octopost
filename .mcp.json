@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "octopost": {
+      "type": "http",
+      "url": "https://octopost.ink/mcp"
+    }
+  }
+}
