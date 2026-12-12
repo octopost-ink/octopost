@@ -1,0 +1,11 @@
+{
+  "name": "octopost",
+  "version": "1.0.0",
+  "description": "Octopost is a social media MCP server and REST API. Your agent posts, schedules and threads to X, Bluesky, Mastodon, LinkedIn, Threads and Instagram, and you approve before it goes out.",
+  "mcpServers": {
+    "octopost": {
+      "httpUrl": "https://octopost.ink/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
